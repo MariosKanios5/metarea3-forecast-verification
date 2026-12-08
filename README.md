@@ -1,2 +1,6 @@
-# metarea3-forecast-verification
+# METAREA III-Forecast-Verification
 • Verification of results of numerical wind and wave prediction models, using observational data from meteorological satellites, floating measuring stations and weather reports for the eastern Mediterranean region (Metarea III) during July-August 2026.
+• Evaluated the accuracy of HNMS marine bulletins and numerical weather prediction models (ECMWF 10 m and 1000 hPa wind, ICON 10 m wind, ECMWF and WAM sea state) for METAREA-III (Eastern Mediterranean and Black Sea) over 01/07–20/08/2026, using satellite data as ground truth: ASCAT scatterometer (METOP-B/C) for wind and altimeter data for wave height.
+• Developed Python code to filter the verification dataset by sea region (Greek vs. foreign waters) and automatically generate pie-chart visualizations of forecast quality for each bulletin and model.
+• Built the dataset in Excel (1,336 wind and 739 sea-state observations) in cooperation with a fellow intern and classified forecasts on the Beaufort and Douglas scales as Good, Moderate, or Bad (under- or overestimation), treating underestimation as the most critical error for maritime safety.
+• Extended the analysis to strong-wind cases (above 5.5 and 6.5 Beaufort) and documented the method's limitations, such as the time gap between satellite passes and model runs.
